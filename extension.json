@@ -1,8 +1,8 @@
 {
-  "version": "4.3.0",
+  "version": "4.3.1",
   "zip": {
-    "url": "https://github.com/marcoscd2203/alerta-redsos-descargas/releases/download/ext-v4.3.0/Alerta_RedSOS_Extension_4_3_0.zip",
-    "sha256": "7fd602f384375b8b5b85d6844ad2ef2841c48dde7d629d8c591a2ad04f828c4c"
+    "url": "https://github.com/marcoscd2203/alerta-redsos-descargas/releases/download/ext-v4.3.1/Alerta_RedSOS_Extension_4_3_1.zip",
+    "sha256": "f43eaac1d899e6b75b5c1b3d3f3881d6eca1feb82a2141ce2e8131bce0aba3b4"
   },
-  "publicada": "2026-12-14T14:59:09-03:00"
+  "publicada": "2026-12-14T15:00:20-03:00"
 }
